@@ -1,0 +1,22 @@
+2026-04-28 12:36:14 - INFO - GraspSystem - 连接机械臂...
+2026-04-28 12:36:16 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-04-28 12:36:16 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM1 @ 115200
+2026-04-28 12:36:16 - INFO - GraspSystem - 机械臂连接成功
+2026-04-28 12:36:16 - INFO - GraspSystem - ======================================================================
+2026-04-28 12:36:16 - INFO - GraspSystem - D435手眼标定程序
+2026-04-28 12:36:16 - INFO - GraspSystem - ======================================================================
+2026-04-28 12:36:16 - INFO - GraspSystem - 
+2026-04-28 12:36:16 - INFO - GraspSystem - 优势:
+2026-04-28 12:36:16 - INFO - GraspSystem -   - 自动获取相机内参，无需标定
+2026-04-28 12:36:16 - INFO - GraspSystem -   - 支持多种标定方法
+2026-04-28 12:36:16 - INFO - GraspSystem -   - 提供标定质量评估
+2026-04-28 12:36:16 - INFO - GraspSystem -   - 支持Charuco板（更精准）
+2026-04-28 12:36:16 - INFO - GraspSystem - 
+2026-04-28 12:36:16 - ERROR - GraspSystem - 标定过程出错: pyrealsense2库未安装，请运行: pip install pyrealsense2
+2026-04-28 12:36:16 - INFO - GraspSystem - 机械臂已断开连接
+2026-04-28 12:36:16 - ERROR - GraspSystem - 
+标定失败，请检查:
+2026-04-28 12:36:16 - ERROR - GraspSystem -   1. 标定板是否正确放置
+2026-04-28 12:36:16 - ERROR - GraspSystem -   2. 机械臂是否正常工作
+2026-04-28 12:36:16 - ERROR - GraspSystem -   3. 相机是否正常工作
+2026-04-28 12:36:16 - ERROR - GraspSystem -   4. 参考 --mode tips 获取标定建议

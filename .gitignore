@@ -1,0 +1,9 @@
+*.pth
+*.pt
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.so
+*.egg-info/

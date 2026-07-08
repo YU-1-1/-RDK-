@@ -1,0 +1,67 @@
+2026-04-28 15:58:55 - INFO - GraspSystem - 初始化D435相机...
+2026-04-28 15:58:55 - INFO - GraspSystem - 相机内参已获取:
+2026-04-28 15:58:55 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-04-28 15:58:55 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-04-28 15:58:55 - INFO - GraspSystem - D435相机初始化成功
+2026-04-28 15:58:55 - INFO - GraspSystem -   分辨率: 640x480
+2026-04-28 15:58:55 - INFO - GraspSystem -   帧率: 30 FPS
+2026-04-28 15:58:55 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-04-28 15:58:57 - INFO - GraspSystem - ✓ D435相机初始化成功
+2026-04-28 15:58:57 - INFO - GraspSystem - 加载YOLO模型...
+2026-04-28 15:58:57 - INFO - GraspSystem - 正在加载YOLO模型: models/yolov8n.onnx
+2026-04-28 15:58:57 - INFO - GraspSystem - ✓ YOLO模型加载成功 (CPU模式)
+2026-04-28 15:58:57 - INFO - GraspSystem -   输入尺寸: (640, 640)
+2026-04-28 15:58:57 - INFO - GraspSystem -   置信度阈值: 0.5
+2026-04-28 15:58:57 - INFO - GraspSystem -   NMS阈值: 0.45
+2026-04-28 15:58:57 - INFO - GraspSystem - ✓ YOLO模型加载成功
+2026-04-28 15:58:57 - INFO - GraspSystem - 连接机械臂...
+2026-04-28 15:58:59 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-04-28 15:58:59 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM1 @ 115200
+2026-04-28 15:58:59 - INFO - GraspSystem - ✓ 机械臂连接成功
+2026-04-28 15:58:59 - INFO - GraspSystem - 基准位置: [120.0, 60.0, 222.2, -180.0, 0.0, -90.0]
+2026-04-28 15:58:59 - INFO - GraspSystem - XY误差补偿: X=-30.0, Y=50.0
+2026-04-28 15:58:59 - INFO - GraspSystem - Z轴高度: 安全=240.0, 接近=120.0, 抓取=60.0
+2026-04-28 15:58:59 - INFO - GraspSystem - 移动到初始位置...
+2026-04-28 15:58:59 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-28 15:58:59 - INFO - GraspSystem -   目标坐标: {'x': 120.0, 'y': 60.0, 'z': 222.2, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-04-28 15:58:59 - INFO - GraspSystem - 初始位置命令已发送，等待到达...
+2026-04-28 15:59:02 - INFO - GraspSystem - ✓ 手眼标定矩阵已加载
+2026-04-28 15:59:02 - INFO - GraspSystem - 
+============================================================
+2026-04-28 15:59:02 - INFO - GraspSystem - YOLO目标检测跟随程序已启动
+2026-04-28 15:59:02 - INFO - GraspSystem - ============================================================
+2026-04-28 15:59:02 - INFO - GraspSystem - YOLO模型: models/yolov8n.onnx
+2026-04-28 15:59:02 - INFO - GraspSystem - 置信度阈值: 0.5
+2026-04-28 15:59:02 - INFO - GraspSystem - 目标类别: 所有可抓取物体 (27 个)
+2026-04-28 15:59:02 - INFO - GraspSystem - 基准位置: [120.0, 60.0, 222.2, -180.0, 0.0, -90.0]
+2026-04-28 15:59:02 - INFO - GraspSystem - X方向系数: 1 (如果反了，用 --x-dir -1)
+2026-04-28 15:59:02 - INFO - GraspSystem - Y方向系数: 1 (如果反了，用 --y-dir -1)
+2026-04-28 15:59:02 - INFO - GraspSystem - 
+2026-04-28 15:59:02 - INFO - GraspSystem - 操作说明:
+2026-04-28 15:59:02 - INFO - GraspSystem -   - 将物体放在相机视野内（距离约20-40cm）
+2026-04-28 15:59:02 - INFO - GraspSystem -   - 当检测到可抓取物体时，按 's' 键开始靠近
+2026-04-28 15:59:02 - INFO - GraspSystem -   - 按 'n' 键切换到下一个检测到的物体
+2026-04-28 15:59:02 - INFO - GraspSystem -   - 靠近后会自动回到初始位置
+2026-04-28 15:59:02 - INFO - GraspSystem -   - 按 'q' 或 ESC 键退出
+2026-04-28 15:59:02 - INFO - GraspSystem - 
+2026-04-28 15:59:02 - INFO - GraspSystem - 可抓取物体列表:
+2026-04-28 15:59:02 - INFO - GraspSystem -   1. bottle
+2026-04-28 15:59:02 - INFO - GraspSystem -   2. wine glass
+2026-04-28 15:59:02 - INFO - GraspSystem -   3. cup
+2026-04-28 15:59:02 - INFO - GraspSystem -   4. fork
+2026-04-28 15:59:02 - INFO - GraspSystem -   5. knife
+2026-04-28 15:59:02 - INFO - GraspSystem -   6. spoon
+2026-04-28 15:59:02 - INFO - GraspSystem -   7. bowl
+2026-04-28 15:59:02 - INFO - GraspSystem -   8. banana
+2026-04-28 15:59:02 - INFO - GraspSystem -   9. apple
+2026-04-28 15:59:02 - INFO - GraspSystem -   10. sandwich
+2026-04-28 15:59:02 - INFO - GraspSystem -   ... 以及其他 17 个物体
+2026-04-28 15:59:02 - INFO - GraspSystem - ============================================================
+2026-04-28 15:59:26 - INFO - GraspSystem - 
+程序被中断
+2026-04-28 15:59:26 - INFO - GraspSystem - 
+清理资源...
+2026-04-28 15:59:28 - INFO - GraspSystem - D435相机已停止
+2026-04-28 15:59:28 - INFO - GraspSystem - 回到初始位置...
+2026-04-28 15:59:28 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-28 15:59:28 - INFO - GraspSystem -   目标坐标: {'x': 120.0, 'y': 60.0, 'z': 222.2, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}

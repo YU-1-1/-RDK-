@@ -1,0 +1,7 @@
+rgb_width=320
+rgb_height=240
+rgb_encoding=rgb8
+depth_width=320
+depth_height=240
+depth_encoding=32FC1
+depth_dtype=float32

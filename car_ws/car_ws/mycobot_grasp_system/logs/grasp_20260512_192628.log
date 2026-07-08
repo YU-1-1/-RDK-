@@ -1,0 +1,108 @@
+2026-05-12 19:26:28 - INFO - GraspSystem - ROS2 node initialized for image publishing
+2026-05-12 19:26:28 - INFO - GraspSystem - 初始化D435相机...
+2026-05-12 19:26:28 - INFO - GraspSystem - 指定设备序列号: 152222070872
+2026-05-12 19:26:29 - INFO - GraspSystem - 相机内参已获取:
+2026-05-12 19:26:29 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-05-12 19:26:29 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-05-12 19:26:29 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 19:26:29 - INFO - GraspSystem -   设备名称: Intel RealSense D435
+2026-05-12 19:26:29 - INFO - GraspSystem -   设备序列号: 152222070872
+2026-05-12 19:26:29 - INFO - GraspSystem -   分辨率: 640x480
+2026-05-12 19:26:29 - INFO - GraspSystem -   帧率: 30 FPS
+2026-05-12 19:26:29 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-05-12 19:26:29 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 19:26:30 - INFO - GraspSystem - Qwen VL client initialized
+2026-05-12 19:26:30 - INFO - GraspSystem - 连接机械臂...
+2026-05-12 19:26:32 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-05-12 19:26:32 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM_mycobot @ 115200
+2026-05-12 19:26:32 - INFO - GraspSystem - 机械臂连接成功
+2026-05-12 19:26:32 - INFO - GraspSystem - 夹爪控制器已初始化
+2026-05-12 19:26:32 - INFO - GraspSystem - 移动到初始位置: [190.0, 60, 260.0, -180.0, 0.0, -90.0]
+2026-05-12 19:26:32 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:26:32 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 260.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 19:26:32 - INFO - GraspSystem - 初始位置命令已发送，等待到达...
+2026-05-12 19:26:35 - INFO - GraspSystem - 当前位置: [190.7, 59.8, 252.1, 176.56, -1.22, -89.37]
+2026-05-12 19:26:35 - INFO - GraspSystem - 
+============================================================
+2026-05-12 19:26:35 - INFO - GraspSystem - VLM视觉抓取程序已启动
+2026-05-12 19:26:35 - INFO - GraspSystem - ============================================================
+2026-05-12 19:26:35 - INFO - GraspSystem - 目标物体: red date
+2026-05-12 19:26:35 - INFO - GraspSystem - 基准位置: [190.0, 60, 260.0, -180.0, 0.0, -90.0]
+2026-05-12 19:26:35 - INFO - GraspSystem - 
+2026-05-12 19:26:35 - INFO - GraspSystem - 操作说明:
+2026-05-12 19:26:35 - INFO - GraspSystem -   - 将物体放在相机视野内（距离约20-30cm）
+2026-05-12 19:26:35 - INFO - GraspSystem -   - 当检测到物体时，按 's' 键开始抓取
+2026-05-12 19:26:35 - INFO - GraspSystem -   - 抓取后会自动回到初始位置并释放物体
+2026-05-12 19:26:35 - INFO - GraspSystem -   - 按 'q' 或 ESC 键退出
+2026-05-12 19:26:35 - INFO - GraspSystem - ============================================================
+2026-05-12 19:26:39 - INFO - GraspSystem - VLM response: red date: [261, 0, 447, 113]
+2026-05-12 19:26:41 - INFO - GraspSystem - VLM response: red date: [260, 0, 447, 115]
+2026-05-12 19:26:42 - INFO - GraspSystem - VLM response: red date: [263, 0, 448, 117]
+2026-05-12 19:26:44 - INFO - GraspSystem - VLM response: red date: [352, 86, 475, 228]
+2026-05-12 19:26:45 - INFO - GraspSystem - VLM response: red date: [289, 68, 475, 228]
+2026-05-12 19:26:47 - INFO - GraspSystem - VLM response: red date: [290, 68, 475, 226]
+2026-05-12 19:26:49 - INFO - GraspSystem - VLM response: red date: [291, 68, 475, 227]
+2026-05-12 19:26:50 - INFO - GraspSystem - VLM response: red date: [291, 68, 475, 227]
+2026-05-12 19:26:52 - INFO - GraspSystem - VLM response: red date: [289, 68, 475, 227]
+2026-05-12 19:26:52 - INFO - GraspSystem - 
+============================================================
+2026-05-12 19:26:52 - INFO - GraspSystem - 开始靠近物体
+2026-05-12 19:26:52 - INFO - GraspSystem - ============================================================
+2026-05-12 19:26:52 - INFO - GraspSystem - 物体偏移: X=-51.8, Y=-106.0 mm
+2026-05-12 19:26:52 - INFO - GraspSystem - 基准位置: [190.0, 60, 260.0, -180.0, 0.0, -90.0]
+2026-05-12 19:26:52 - INFO - GraspSystem - 方向系数: X=1, Y=1
+2026-05-12 19:26:52 - INFO - GraspSystem - 
+计算目标位置: X=296.0, Y=111.8
+2026-05-12 19:26:52 - INFO - GraspSystem - 
+步骤1: 打开夹爪
+2026-05-12 19:26:52 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=100) - 成功
+2026-05-12 19:26:52 - INFO - GraspSystem -   夹爪已打开
+2026-05-12 19:26:53 - INFO - GraspSystem - 
+步骤2: 移动到目标上方
+2026-05-12 19:26:53 - INFO - GraspSystem -   目标位置: [296.0, 111.8, 230.0, -180.0, 0.0, -90.0]
+2026-05-12 19:26:53 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:26:53 - INFO - GraspSystem -   目标坐标: {'x': 296.0, 'y': 111.8, 'z': 230.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 25, 'mode': 1}
+2026-05-12 19:26:56 - INFO - GraspSystem - 
+步骤3: 下降到接近高度
+2026-05-12 19:26:56 - INFO - GraspSystem -   目标位置: [296.0, 111.8, 200.0, -180.0, 0.0, -90.0]
+2026-05-12 19:26:56 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:26:56 - INFO - GraspSystem -   目标坐标: {'x': 296.0, 'y': 111.8, 'z': 200.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 25, 'mode': 1}
+2026-05-12 19:26:58 - INFO - GraspSystem - 
+步骤4: 下降到抓取高度
+2026-05-12 19:26:58 - INFO - GraspSystem -   目标位置: [296.0, 111.8, 180.0, -180.0, 0.0, -90.0]
+2026-05-12 19:26:58 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:26:58 - INFO - GraspSystem -   目标坐标: {'x': 296.0, 'y': 111.8, 'z': 180.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 25, 'mode': 1}
+2026-05-12 19:27:00 - INFO - GraspSystem - 
+步骤5: 关闭夹爪抓取
+2026-05-12 19:27:00 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=0) - 成功
+2026-05-12 19:27:00 - INFO - GraspSystem -   夹爪已关闭
+2026-05-12 19:27:02 - INFO - GraspSystem - 
+✓ 抓取完成
+2026-05-12 19:27:03 - INFO - GraspSystem - 
+============================================================
+2026-05-12 19:27:03 - INFO - GraspSystem - 回到初始位置
+2026-05-12 19:27:03 - INFO - GraspSystem - ============================================================
+2026-05-12 19:27:03 - INFO - GraspSystem - 步骤1: 提升到安全高度
+2026-05-12 19:27:04 - ERROR - GraspSystem - 获取坐标失败，返回错误码: -1
+2026-05-12 19:27:04 - INFO - GraspSystem - 步骤2: 回到初始位置
+2026-05-12 19:27:04 - INFO - GraspSystem -   目标: [190.0, 60, 260.0, -180.0, 0.0, -90.0]
+2026-05-12 19:27:04 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:27:04 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 260.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 19:27:04 - INFO - GraspSystem - ✓ 回到初始位置命令已发送
+2026-05-12 19:27:07 - INFO - GraspSystem - 步骤3: 打开夹爪释放物体
+2026-05-12 19:27:07 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=100) - 成功
+2026-05-12 19:27:08 - INFO - GraspSystem - 
+抓取任务完成！程序将在3秒后退出...
+2026-05-12 19:27:11 - INFO - GraspSystem - 
+清理资源...
+2026-05-12 19:27:11 - INFO - GraspSystem - D435相机已停止
+2026-05-12 19:27:11 - INFO - GraspSystem - 打开夹爪...
+2026-05-12 19:27:11 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=100) - 成功
+2026-05-12 19:27:12 - INFO - GraspSystem - 回到初始位置...
+2026-05-12 19:27:12 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:27:12 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 260.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 19:27:14 - INFO - GraspSystem - 机械臂已断开连接
+2026-05-12 19:27:14 - INFO - GraspSystem - 
+============================================================
+2026-05-12 19:27:14 - INFO - GraspSystem - 程序结束
+2026-05-12 19:27:14 - INFO - GraspSystem - ============================================================

@@ -1,0 +1,2 @@
+2026-04-27 14:03:47 - ERROR - GraspSystem - 机械臂连接失败: [Errno 13] could not open port /dev/ttyACM0: [Errno 13] Permission denied: '/dev/ttyACM0'
+2026-04-27 14:03:47 - ERROR - GraspSystem - 无法连接机械臂: 机械臂连接失败: [Errno 13] could not open port /dev/ttyACM0: [Errno 13] Permission denied: '/dev/ttyACM0'

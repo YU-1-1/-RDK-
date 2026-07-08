@@ -1,0 +1,18 @@
+2026-05-06 10:21:30 - INFO - GraspSystem - 加载手眼标定参数...
+2026-05-06 10:21:30 - INFO - GraspSystem - 手眼标定参数加载成功
+2026-05-06 10:21:30 - INFO - GraspSystem - 初始化D435相机...
+2026-05-06 10:21:30 - INFO - GraspSystem - 指定设备序列号: 152222070872
+2026-05-06 10:21:30 - INFO - GraspSystem - 相机内参已获取:
+2026-05-06 10:21:30 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-05-06 10:21:30 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-05-06 10:21:30 - INFO - GraspSystem - D435相机初始化成功
+2026-05-06 10:21:30 - INFO - GraspSystem -   设备名称: Intel RealSense D435
+2026-05-06 10:21:30 - INFO - GraspSystem -   设备序列号: 152222070872
+2026-05-06 10:21:30 - INFO - GraspSystem -   分辨率: 640x480
+2026-05-06 10:21:30 - INFO - GraspSystem -   帧率: 30 FPS
+2026-05-06 10:21:30 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-05-06 10:21:31 - INFO - GraspSystem - D435相机初始化成功
+2026-05-06 10:21:31 - INFO - GraspSystem - 连接机械臂...
+2026-05-06 10:21:31 - ERROR - GraspSystem - 机械臂连接失败: [Errno 2] could not open port /dev/ttyACM2: [Errno 2] No such file or directory: '/dev/ttyACM2'
+2026-05-06 10:21:31 - ERROR - GraspSystem - 机械臂连接失败: 机械臂连接失败: [Errno 2] could not open port /dev/ttyACM2: [Errno 2] No such file or directory: '/dev/ttyACM2'
+2026-05-06 10:21:31 - INFO - GraspSystem - D435相机已停止

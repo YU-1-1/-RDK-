@@ -1,0 +1,7 @@
+2026-04-30 16:33:17 - INFO - GraspSystem - 相机内参已获取:
+2026-04-30 16:33:17 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-04-30 16:33:17 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-04-30 16:33:17 - INFO - GraspSystem - D435相机初始化成功
+2026-04-30 16:33:17 - INFO - GraspSystem -   分辨率: 640x480
+2026-04-30 16:33:17 - INFO - GraspSystem -   帧率: 30 FPS
+2026-04-30 16:33:17 - INFO - GraspSystem -   深度比例: 0.0010000000474974513

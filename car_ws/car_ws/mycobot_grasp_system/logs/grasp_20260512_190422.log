@@ -1,0 +1,98 @@
+2026-05-12 19:04:22 - INFO - GraspSystem - ROS2 node initialized for image publishing
+2026-05-12 19:04:22 - INFO - GraspSystem - 初始化D435相机...
+2026-05-12 19:04:23 - INFO - GraspSystem - 指定设备序列号: 152222070872
+2026-05-12 19:04:23 - INFO - GraspSystem - 相机内参已获取:
+2026-05-12 19:04:23 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-05-12 19:04:23 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-05-12 19:04:23 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 19:04:23 - INFO - GraspSystem -   设备名称: Intel RealSense D435
+2026-05-12 19:04:23 - INFO - GraspSystem -   设备序列号: 152222070872
+2026-05-12 19:04:23 - INFO - GraspSystem -   分辨率: 640x480
+2026-05-12 19:04:23 - INFO - GraspSystem -   帧率: 30 FPS
+2026-05-12 19:04:23 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-05-12 19:04:23 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 19:04:24 - INFO - GraspSystem - Qwen VL client initialized
+2026-05-12 19:04:24 - INFO - GraspSystem - 连接机械臂...
+2026-05-12 19:04:26 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-05-12 19:04:26 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM_mycobot @ 115200
+2026-05-12 19:04:26 - INFO - GraspSystem - 机械臂连接成功
+2026-05-12 19:04:26 - INFO - GraspSystem - 夹爪控制器已初始化
+2026-05-12 19:04:26 - INFO - GraspSystem - 移动到初始位置: [190.0, 60, 250.0, -180.0, 0.0, -90.0]
+2026-05-12 19:04:26 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:04:26 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 250.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 19:04:26 - INFO - GraspSystem - 初始位置命令已发送，等待到达...
+2026-05-12 19:04:29 - INFO - GraspSystem - 当前位置: [191.9, 60.6, 238.1, 175.74, -2.08, -91.1]
+2026-05-12 19:04:29 - INFO - GraspSystem - 
+============================================================
+2026-05-12 19:04:29 - INFO - GraspSystem - VLM视觉抓取程序已启动
+2026-05-12 19:04:29 - INFO - GraspSystem - ============================================================
+2026-05-12 19:04:29 - INFO - GraspSystem - 目标物体: tissue
+2026-05-12 19:04:29 - INFO - GraspSystem - 基准位置: [190.0, 60, 250.0, -180.0, 0.0, -90.0]
+2026-05-12 19:04:29 - INFO - GraspSystem - 
+2026-05-12 19:04:29 - INFO - GraspSystem - 操作说明:
+2026-05-12 19:04:29 - INFO - GraspSystem -   - 将物体放在相机视野内（距离约20-30cm）
+2026-05-12 19:04:29 - INFO - GraspSystem -   - 当检测到物体时，按 's' 键开始抓取
+2026-05-12 19:04:29 - INFO - GraspSystem -   - 抓取后会自动回到初始位置并释放物体
+2026-05-12 19:04:29 - INFO - GraspSystem -   - 按 'q' 或 ESC 键退出
+2026-05-12 19:04:29 - INFO - GraspSystem - ============================================================
+2026-05-12 19:04:32 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:32 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:33 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:33 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:34 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:34 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:36 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:36 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:37 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:37 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:38 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:38 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:40 - INFO - GraspSystem - VLM response: tissue: [82, 0, 574, 126]
+2026-05-12 19:04:42 - INFO - GraspSystem - VLM response: tissue: [49, 0, 497, 132]
+2026-05-12 19:04:43 - INFO - GraspSystem - VLM response: tissue: [58, 0, 497, 126]
+2026-05-12 19:04:44 - INFO - GraspSystem - VLM response: tissue: [58, 0, 493, 126]
+2026-05-12 19:04:46 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:46 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:46 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:46 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:48 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:48 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:49 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:49 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:50 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:50 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:51 - INFO - GraspSystem - VLM response: 未检测到
+2026-05-12 19:04:51 - WARNING - GraspSystem - No bounding boxes parsed from response
+2026-05-12 19:04:54 - INFO - GraspSystem - VLM response: tissue: [94, 75, 586, 271]
+2026-05-12 19:04:55 - INFO - GraspSystem - VLM response: tissue: [94, 82, 586, 270]
+2026-05-12 19:04:56 - INFO - GraspSystem - VLM response: tissue: [95, 82, 587, 268]
+2026-05-12 19:04:58 - INFO - GraspSystem - VLM response: tissue: [93, 81, 587, 276]
+2026-05-12 19:04:59 - INFO - GraspSystem - VLM response: tissue: [95, 81, 587, 270]
+2026-05-12 19:05:00 - INFO - GraspSystem - VLM response: tissue: [94, 80, 587, 273]
+2026-05-12 19:05:02 - INFO - GraspSystem - VLM response: tissue: [91, 78, 586, 273]
+2026-05-12 19:05:02 - WARNING - GraspSystem - 
+未检测到物体，无法靠近
+2026-05-12 19:05:03 - INFO - GraspSystem - VLM response: tissue: [94, 81, 590, 270]
+2026-05-12 19:05:05 - INFO - GraspSystem - VLM response: tissue: [95, 81, 587, 268]
+2026-05-12 19:05:06 - INFO - GraspSystem - VLM response: tissue: [93, 80, 587, 271]
+2026-05-12 19:05:08 - INFO - GraspSystem - VLM response: tissue: [94, 80, 587, 273]
+2026-05-12 19:05:10 - INFO - GraspSystem - VLM response: tissue: [92, 81, 586, 270]
+2026-05-12 19:05:11 - INFO - GraspSystem - VLM response: tissue: [94, 80, 590, 271]
+2026-05-12 19:05:13 - INFO - GraspSystem - VLM response: tissue: [95, 80, 588, 271]
+2026-05-12 19:05:14 - INFO - GraspSystem - VLM response: tissue: [94, 80, 587, 268]
+2026-05-12 19:05:15 - INFO - GraspSystem - VLM response: tissue: [94, 80, 591, 273]
+2026-05-12 19:05:16 - INFO - GraspSystem - VLM response: tissue: [95, 78, 588, 273]
+2026-05-12 19:05:17 - INFO - GraspSystem - VLM response: tissue: [93, 78, 586, 270]
+2026-05-12 19:05:19 - INFO - GraspSystem - VLM response: tissue: [92, 80, 587, 268]
+2026-05-12 19:05:21 - INFO - GraspSystem - VLM response: tissue: [93, 81, 590, 272]
+2026-05-12 19:05:23 - INFO - GraspSystem - 
+程序被中断
+2026-05-12 19:05:23 - INFO - GraspSystem - 
+清理资源...
+2026-05-12 19:05:23 - INFO - GraspSystem - D435相机已停止
+2026-05-12 19:05:23 - INFO - GraspSystem - 打开夹爪...
+2026-05-12 19:05:23 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=100) - 成功
+2026-05-12 19:05:24 - INFO - GraspSystem - 回到初始位置...
+2026-05-12 19:05:24 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:05:24 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 250.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 19:05:26 - INFO - GraspSystem - 机械臂已断开连接

@@ -1,0 +1,109 @@
+2026-05-12 19:06:20 - INFO - GraspSystem - ROS2 node initialized for image publishing
+2026-05-12 19:06:20 - INFO - GraspSystem - 初始化D435相机...
+2026-05-12 19:06:21 - INFO - GraspSystem - 指定设备序列号: 152222070872
+2026-05-12 19:06:21 - INFO - GraspSystem - 相机内参已获取:
+2026-05-12 19:06:21 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-05-12 19:06:21 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-05-12 19:06:21 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 19:06:21 - INFO - GraspSystem -   设备名称: Intel RealSense D435
+2026-05-12 19:06:21 - INFO - GraspSystem -   设备序列号: 152222070872
+2026-05-12 19:06:21 - INFO - GraspSystem -   分辨率: 640x480
+2026-05-12 19:06:21 - INFO - GraspSystem -   帧率: 30 FPS
+2026-05-12 19:06:21 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-05-12 19:06:21 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 19:06:22 - INFO - GraspSystem - Qwen VL client initialized
+2026-05-12 19:06:22 - INFO - GraspSystem - 连接机械臂...
+2026-05-12 19:06:24 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-05-12 19:06:24 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM_mycobot @ 115200
+2026-05-12 19:06:24 - INFO - GraspSystem - 机械臂连接成功
+2026-05-12 19:06:24 - INFO - GraspSystem - 夹爪控制器已初始化
+2026-05-12 19:06:24 - INFO - GraspSystem - 移动到初始位置: [190.0, 60, 250.0, -180.0, 0.0, -90.0]
+2026-05-12 19:06:24 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:06:24 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 250.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 19:06:24 - INFO - GraspSystem - 初始位置命令已发送，等待到达...
+2026-05-12 19:06:27 - INFO - GraspSystem - 当前位置: [191.1, 60.0, 238.8, 175.53, -2.24, -91.09]
+2026-05-12 19:06:27 - INFO - GraspSystem - 
+============================================================
+2026-05-12 19:06:27 - INFO - GraspSystem - VLM视觉抓取程序已启动
+2026-05-12 19:06:27 - INFO - GraspSystem - ============================================================
+2026-05-12 19:06:27 - INFO - GraspSystem - 目标物体: red date
+2026-05-12 19:06:27 - INFO - GraspSystem - 基准位置: [190.0, 60, 250.0, -180.0, 0.0, -90.0]
+2026-05-12 19:06:27 - INFO - GraspSystem - 
+2026-05-12 19:06:27 - INFO - GraspSystem - 操作说明:
+2026-05-12 19:06:27 - INFO - GraspSystem -   - 将物体放在相机视野内（距离约20-30cm）
+2026-05-12 19:06:27 - INFO - GraspSystem -   - 当检测到物体时，按 's' 键开始抓取
+2026-05-12 19:06:27 - INFO - GraspSystem -   - 抓取后会自动回到初始位置并释放物体
+2026-05-12 19:06:27 - INFO - GraspSystem -   - 按 'q' 或 ESC 键退出
+2026-05-12 19:06:27 - INFO - GraspSystem - ============================================================
+2026-05-12 19:06:31 - INFO - GraspSystem - VLM response: red date: [387, 105, 579, 304]
+2026-05-12 19:06:34 - INFO - GraspSystem - VLM response: red date: [387, 106, 577, 304]
+2026-05-12 19:06:35 - INFO - GraspSystem - VLM response: red date: [387, 106, 579, 306]
+2026-05-12 19:06:38 - INFO - GraspSystem - VLM response: red date: [386, 107, 577, 304]
+2026-05-12 19:06:39 - INFO - GraspSystem - VLM response: red date: [389, 106, 578, 304]
+2026-05-12 19:06:40 - INFO - GraspSystem - VLM response: red date: [402, 71, 598, 273]
+2026-05-12 19:06:44 - INFO - GraspSystem - VLM response: red date: [410, 72, 600, 271]
+2026-05-12 19:06:46 - INFO - GraspSystem - VLM response: red date: [410, 73, 602, 272]
+2026-05-12 19:06:48 - INFO - GraspSystem - VLM response: red date: [410, 72, 601, 271]
+2026-05-12 19:06:50 - INFO - GraspSystem - VLM response: red date: [409, 72, 601, 273]
+2026-05-12 19:06:51 - INFO - GraspSystem - VLM response: red date: [410, 72, 602, 273]
+2026-05-12 19:06:52 - INFO - GraspSystem - VLM response: red date: [409, 73, 601, 271]
+2026-05-12 19:06:54 - INFO - GraspSystem - VLM response: red date: [410, 72, 603, 273]
+2026-05-12 19:06:54 - WARNING - GraspSystem - 
+未检测到物体，无法靠近
+2026-05-12 19:06:55 - INFO - GraspSystem - VLM response: red date: [410, 73, 602, 272]
+2026-05-12 19:06:57 - INFO - GraspSystem - VLM response: red date: [410, 72, 603, 275]
+2026-05-12 19:06:59 - INFO - GraspSystem - VLM response: red date: [408, 72, 601, 273]
+2026-05-12 19:07:00 - INFO - GraspSystem - VLM response: red date: [410, 73, 602, 273]
+2026-05-12 19:07:02 - INFO - GraspSystem - VLM response: red date: [409, 73, 602, 271]
+2026-05-12 19:07:04 - INFO - GraspSystem - VLM response: red date: [409, 71, 602, 272]
+2026-05-12 19:07:06 - INFO - GraspSystem - VLM response: red date: [410, 73, 601, 272]
+2026-05-12 19:07:08 - INFO - GraspSystem - VLM response: red date: [409, 72, 601, 272]
+2026-05-12 19:07:09 - INFO - GraspSystem - VLM response: red date: [215, 187, 401, 392]
+2026-05-12 19:07:11 - INFO - GraspSystem - VLM response: red date: [214, 187, 401, 393]
+2026-05-12 19:07:12 - INFO - GraspSystem - VLM response: red date: [214, 187, 401, 393]
+2026-05-12 19:07:14 - INFO - GraspSystem - VLM response: red date: [214, 187, 400, 392]
+2026-05-12 19:07:16 - INFO - GraspSystem - VLM response: red date: [214, 187, 401, 392]
+2026-05-12 19:07:17 - INFO - GraspSystem - VLM response: red date: [214, 187, 401, 393]
+2026-05-12 19:07:19 - INFO - GraspSystem - VLM response: red date: [215, 187, 400, 392]
+2026-05-12 19:07:20 - INFO - GraspSystem - VLM response: red date: [214, 187, 400, 394]
+2026-05-12 19:07:22 - INFO - GraspSystem - VLM response: red date: [214, 187, 402, 393]
+2026-05-12 19:07:23 - INFO - GraspSystem - VLM response: red date: [215, 187, 401, 392]
+2026-05-12 19:07:25 - INFO - GraspSystem - VLM response: red date: [214, 187, 401, 393]
+2026-05-12 19:07:26 - INFO - GraspSystem - VLM response: red date: [215, 187, 401, 393]
+2026-05-12 19:07:28 - INFO - GraspSystem - VLM response: red date: [214, 187, 400, 393]
+2026-05-12 19:07:30 - INFO - GraspSystem - VLM response: red date: [214, 187, 401, 392]
+2026-05-12 19:07:31 - INFO - GraspSystem - VLM response: red date: [215, 187, 400, 393]
+2026-05-12 19:07:32 - INFO - GraspSystem - VLM response: red date: [214, 187, 403, 395]
+2026-05-12 19:07:34 - INFO - GraspSystem - VLM response: red date: [214, 187, 400, 394]
+2026-05-12 19:07:35 - INFO - GraspSystem - VLM response: red date: [215, 187, 402, 392]
+2026-05-12 19:07:36 - INFO - GraspSystem - VLM response: red date: [215, 187, 401, 393]
+2026-05-12 19:07:38 - INFO - GraspSystem - VLM response: red date: [215, 187, 403, 394]
+2026-05-12 19:07:39 - INFO - GraspSystem - VLM response: red date: [214, 187, 402, 395]
+2026-05-12 19:07:40 - INFO - GraspSystem - VLM response: red date: [215, 186, 400, 393]
+2026-05-12 19:07:42 - INFO - GraspSystem - VLM response: red date: [215, 187, 401, 392]
+2026-05-12 19:07:44 - INFO - GraspSystem - VLM response: red date: [214, 187, 400, 393]
+2026-05-12 19:07:47 - INFO - GraspSystem - VLM response: red date: [215, 187, 400, 393]
+2026-05-12 19:07:48 - INFO - GraspSystem - VLM response: red date: [214, 187, 401, 392]
+2026-05-12 19:07:49 - INFO - GraspSystem - VLM response: red date: [215, 187, 400, 394]
+2026-05-12 19:08:28 - INFO - GraspSystem - VLM response: red date: [218, 184, 403, 389]
+2026-05-12 19:08:30 - INFO - GraspSystem - VLM response: red date: [217, 185, 403, 390]
+2026-05-12 19:08:33 - INFO - GraspSystem - VLM response: red date: [218, 184, 403, 390]
+2026-05-12 19:08:35 - INFO - GraspSystem - VLM response: red date: [218, 184, 405, 390]
+2026-05-12 19:08:37 - INFO - GraspSystem - VLM response: red date: [218, 185, 404, 390]
+2026-05-12 19:08:39 - INFO - GraspSystem - VLM response: red date: [218, 185, 403, 387]
+2026-05-12 19:08:39 - WARNING - GraspSystem - 
+未检测到物体，无法靠近
+2026-05-12 19:08:41 - INFO - GraspSystem - VLM response: red date: [218, 185, 403, 390]
+2026-05-12 19:08:43 - INFO - GraspSystem - VLM response: red date: [453, 97, 640, 295]
+2026-05-12 19:08:44 - INFO - GraspSystem - VLM response: red date: [453, 97, 640, 296]
+2026-05-12 19:08:45 - INFO - GraspSystem - 
+程序被中断
+2026-05-12 19:08:45 - INFO - GraspSystem - 
+清理资源...
+2026-05-12 19:08:46 - INFO - GraspSystem - D435相机已停止
+2026-05-12 19:08:46 - INFO - GraspSystem - 打开夹爪...
+2026-05-12 19:08:46 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=100) - 成功
+2026-05-12 19:08:46 - INFO - GraspSystem - 回到初始位置...
+2026-05-12 19:08:46 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 19:08:46 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 250.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 19:08:48 - INFO - GraspSystem - 机械臂已断开连接

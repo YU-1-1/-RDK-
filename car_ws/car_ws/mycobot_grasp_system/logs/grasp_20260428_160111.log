@@ -1,0 +1,5 @@
+2026-04-28 16:01:11 - INFO - GraspSystem - 正在加载YOLO模型: models/yolov8n.onnx
+2026-04-28 16:01:12 - INFO - GraspSystem - ✓ YOLO模型加载成功 (CPU模式)
+2026-04-28 16:01:12 - INFO - GraspSystem -   输入尺寸: (640, 640)
+2026-04-28 16:01:12 - INFO - GraspSystem -   置信度阈值: 0.5
+2026-04-28 16:01:12 - INFO - GraspSystem -   NMS阈值: 0.45

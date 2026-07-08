@@ -1,0 +1,69 @@
+[
+  {
+    "angle_deg": 18.65,
+    "bbox": [
+      108,
+      195,
+      80,
+      218
+    ],
+    "bbox_normalized": [
+      0.23223223223223224,
+      0.6341341341341341,
+      0.12612612612612611,
+      0.45345345345345345
+    ],
+    "camera_frame": {
+      "depth_m": 1.135,
+      "pixel_x": 148,
+      "pixel_y": 304
+    },
+    "confidence": 0.9,
+    "depth_distance_m": 1.1350001096725464,
+    "depth_stats": {
+      "center_depth_m": 1.3480000495910645,
+      "depth_unit_detected": "meters",
+      "filtered_ratio": 1.0,
+      "max_depth_m": 1.4820001125335693,
+      "mean_depth_m": 1.2100435495376587,
+      "median_depth_m": 1.1740000247955322,
+      "min_depth_m": 1.1350001096725464,
+      "original_pixels": 17078,
+      "peak_depth_m": 1.1662302017211914,
+      "valid_pixels": 17078
+    },
+    "distance_m": 1.186,
+    "footprint": {
+      "depth_span_m": 0.35,
+      "far_distance_m": 1.48,
+      "near_distance_m": 1.14
+    },
+    "forward_m": 1.129,
+    "label": "red fire extinguisher",
+    "left_m": 0.363,
+    "mask_center": [
+      148,
+      304
+    ],
+    "position_3d": {
+      "x": 1.129,
+      "y": 0.363,
+      "z": 0.0
+    },
+    "relative_position": {
+      "angle": 18.65125,
+      "camera_x": -0.36298091498186574,
+      "camera_y": 0.11207085640184439,
+      "camera_z": 1.1294535723534853,
+      "distance": 1.1863475530986365,
+      "forward": 1.1294535723534853,
+      "left": 0.36298091498186574
+    },
+    "robot_frame": {
+      "angle_deg": 18.65,
+      "distance": 1.186,
+      "x": 1.129,
+      "y": 0.363
+    }
+  }
+]

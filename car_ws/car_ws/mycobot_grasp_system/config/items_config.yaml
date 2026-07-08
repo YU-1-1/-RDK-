@@ -1,0 +1,30 @@
+items:
+  - name: "方块物品"
+    aruco_id: 0
+    aruco_size: 0.05
+    offset_x: 0.0
+    offset_y: 0.0
+    offset_z: -0.02
+    gripper_width: 50
+    gripper_rotation: 0.0
+    approach_height: 50.0
+  
+  - name: "圆柱物品"
+    aruco_id: 1
+    aruco_size: 0.05
+    offset_x: 0.0
+    offset_y: 0.0
+    offset_z: -0.03
+    gripper_width: 40
+    gripper_rotation: 45.0
+    approach_height: 60.0
+  
+  - name: "小盒子"
+    aruco_id: 2
+    aruco_size: 0.04
+    offset_x: 0.01
+    offset_y: 0.0
+    offset_z: -0.015
+    gripper_width: 35
+    gripper_rotation: 0.0
+    approach_height: 40.0

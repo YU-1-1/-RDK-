@@ -1,0 +1,71 @@
+2026-04-28 13:08:46 - INFO - GraspSystem - 连接机械臂...
+2026-04-28 13:08:48 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-04-28 13:08:48 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM1 @ 115200
+2026-04-28 13:08:48 - INFO - GraspSystem - 机械臂连接成功
+2026-04-28 13:08:48 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:08:48 - INFO - GraspSystem - D435手眼标定程序
+2026-04-28 13:08:48 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:08:48 - INFO - GraspSystem - 
+2026-04-28 13:08:48 - INFO - GraspSystem - 优势:
+2026-04-28 13:08:48 - INFO - GraspSystem -   - 自动获取相机内参，无需标定
+2026-04-28 13:08:48 - INFO - GraspSystem -   - 支持多种标定方法
+2026-04-28 13:08:48 - INFO - GraspSystem -   - 提供标定质量评估
+2026-04-28 13:08:48 - INFO - GraspSystem -   - 支持Charuco板（更精准）
+2026-04-28 13:08:48 - INFO - GraspSystem - 
+2026-04-28 13:08:48 - INFO - GraspSystem - 相机内参已获取:
+2026-04-28 13:08:48 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-04-28 13:08:48 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-04-28 13:08:48 - INFO - GraspSystem - D435相机初始化成功
+2026-04-28 13:08:48 - INFO - GraspSystem -   分辨率: 640x480
+2026-04-28 13:08:48 - INFO - GraspSystem -   帧率: 30 FPS
+2026-04-28 13:08:48 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-04-28 13:08:50 - INFO - GraspSystem - D435相机已初始化
+2026-04-28 13:08:50 - INFO - GraspSystem - 相机内参矩阵:
+[[608.05126953   0.         310.38943481]
+ [  0.         608.26989746 242.66664124]
+ [  0.           0.           1.        ]]
+2026-04-28 13:08:50 - INFO - GraspSystem - 畸变系数:
+[0. 0. 0. 0. 0.]
+2026-04-28 13:08:50 - INFO - GraspSystem - 相机参数已保存到: config/d435_camera_params.npz
+2026-04-28 13:08:50 - INFO - GraspSystem - 相机参数已保存到: config/d435_camera_params.npz
+2026-04-28 13:08:50 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:08:50 - INFO - GraspSystem - D435手眼标定程序 - 优化版
+2026-04-28 13:08:50 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:08:50 - INFO - GraspSystem - 
+2026-04-28 13:08:50 - INFO - GraspSystem - 标定板信息:
+2026-04-28 13:08:50 - INFO - GraspSystem -   类型: 棋盘格
+2026-04-28 13:08:50 - INFO - GraspSystem -   尺寸: 9 x 6 格
+2026-04-28 13:08:50 - INFO - GraspSystem -   每格大小: 24.0 mm
+2026-04-28 13:08:50 - INFO - GraspSystem - 
+2026-04-28 13:08:50 - INFO - GraspSystem - 需要采集样本数: 15
+2026-04-28 13:08:50 - INFO - GraspSystem - 
+2026-04-28 13:08:50 - INFO - GraspSystem - 操作说明:
+2026-04-28 13:08:50 - INFO - GraspSystem -   1. 将标定板固定在相机视野内（建议使用支架固定）
+2026-04-28 13:08:50 - INFO - GraspSystem -   2. 移动机械臂到不同位置和姿态
+2026-04-28 13:08:50 - INFO - GraspSystem -   3. 按 's' 键采集当前样本
+2026-04-28 13:08:50 - INFO - GraspSystem -   4. 按 'q' 键退出并开始标定
+2026-04-28 13:08:50 - INFO - GraspSystem - 
+2026-04-28 13:08:50 - INFO - GraspSystem - 标定建议:
+2026-04-28 13:08:50 - INFO - GraspSystem -   - 机械臂移动范围要尽可能大
+2026-04-28 13:08:50 - INFO - GraspSystem -   - 末端姿态变化要丰富（旋转不同角度）
+2026-04-28 13:08:50 - INFO - GraspSystem -   - 确保每个位置都能清晰看到标定板
+2026-04-28 13:08:50 - INFO - GraspSystem -   - 避免机械臂姿态过于相似
+2026-04-28 13:08:50 - INFO - GraspSystem -   - 建议采集15-20个样本
+2026-04-28 13:08:50 - INFO - GraspSystem -   - 标定板应充满画面的 1/3 到 2/3
+2026-04-28 13:08:50 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:08:51 - INFO - GraspSystem - 
+等待相机启动...
+2026-04-28 13:08:53 - INFO - GraspSystem - 相机已就绪，开始采集样本...
+2026-04-28 13:08:55 - INFO - GraspSystem - 用户按下q键，退出采集
+2026-04-28 13:08:55 - INFO - GraspSystem - 
+采集完成，共 0 个样本
+2026-04-28 13:08:55 - ERROR - GraspSystem - 样本数量不足，需要至少10个，当前只有 0 个
+2026-04-28 13:08:55 - ERROR - GraspSystem - 手眼标定失败!
+2026-04-28 13:08:56 - INFO - GraspSystem - D435相机已停止
+2026-04-28 13:08:56 - INFO - GraspSystem - 机械臂已断开连接
+2026-04-28 13:08:56 - ERROR - GraspSystem - 
+标定失败，请检查:
+2026-04-28 13:08:56 - ERROR - GraspSystem -   1. 标定板是否正确放置
+2026-04-28 13:08:56 - ERROR - GraspSystem -   2. 机械臂是否正常工作
+2026-04-28 13:08:56 - ERROR - GraspSystem -   3. 相机是否正常工作
+2026-04-28 13:08:56 - ERROR - GraspSystem -   4. 参考 --mode tips 获取标定建议

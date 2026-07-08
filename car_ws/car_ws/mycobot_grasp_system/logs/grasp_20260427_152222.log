@@ -1,0 +1,13 @@
+2026-04-27 15:22:24 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-04-27 15:22:24 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM0 @ 115200
+2026-04-27 15:22:24 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-27 15:22:24 - INFO - GraspSystem -   目标坐标: {'x': 200, 'y': 0, 'z': 300, 'rx': 0, 'ry': 0, 'rz': 0, 'speed': 30, 'mode': 1}
+2026-04-27 15:22:26 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-27 15:22:26 - INFO - GraspSystem -   目标坐标: {'x': 200, 'y': 100, 'z': 300, 'rx': 0, 'ry': 0, 'rz': 0, 'speed': 30, 'mode': 1}
+2026-04-27 15:22:28 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-27 15:22:28 - INFO - GraspSystem -   目标坐标: {'x': 200, 'y': -100, 'z': 300, 'rx': 0, 'ry': 0, 'rz': 0, 'speed': 30, 'mode': 1}
+2026-04-27 15:22:30 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-27 15:22:30 - INFO - GraspSystem -   目标坐标: {'x': 200, 'y': 0, 'z': 400, 'rx': 0, 'ry': 0, 'rz': 0, 'speed': 30, 'mode': 1}
+2026-04-27 15:22:32 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-27 15:22:32 - INFO - GraspSystem -   目标坐标: {'x': 200, 'y': 0, 'z': 200, 'rx': 0, 'ry': 0, 'rz': 0, 'speed': 30, 'mode': 1}
+2026-04-27 15:22:34 - INFO - GraspSystem - 机械臂已断开连接

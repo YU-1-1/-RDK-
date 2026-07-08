@@ -1,0 +1,9 @@
+camera_type=car
+rgb_width=640
+rgb_height=480
+depth_width=640
+depth_height=480
+depth_scale=0.0010000000474974513
+depth_unit=meters
+depth_encoding=float32
+timestamp=20260602_151826

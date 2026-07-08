@@ -1,0 +1,53 @@
+2026-05-12 20:54:19 - INFO - GraspSystem - ROS2 node initialized for image publishing
+2026-05-12 20:54:19 - INFO - GraspSystem - 初始化D435相机...
+2026-05-12 20:54:19 - INFO - GraspSystem - 指定设备序列号: 152222070872
+2026-05-12 20:54:19 - INFO - GraspSystem - 相机内参已获取:
+2026-05-12 20:54:19 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-05-12 20:54:19 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-05-12 20:54:19 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 20:54:19 - INFO - GraspSystem -   设备名称: Intel RealSense D435
+2026-05-12 20:54:19 - INFO - GraspSystem -   设备序列号: 152222070872
+2026-05-12 20:54:19 - INFO - GraspSystem -   分辨率: 640x480
+2026-05-12 20:54:19 - INFO - GraspSystem -   帧率: 30 FPS
+2026-05-12 20:54:19 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-05-12 20:54:19 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 20:54:20 - INFO - GraspSystem - Qwen VL client initialized
+2026-05-12 20:54:20 - INFO - GraspSystem - 连接机械臂...
+2026-05-12 20:54:22 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-05-12 20:54:22 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM_mycobot @ 115200
+2026-05-12 20:54:22 - INFO - GraspSystem - 机械臂连接成功
+2026-05-12 20:54:22 - INFO - GraspSystem - 夹爪控制器已初始化
+2026-05-12 20:54:22 - INFO - GraspSystem - 初始化夹爪关闭...
+2026-05-12 20:54:22 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=0) - 成功
+2026-05-12 20:54:23 - INFO - GraspSystem - 移动到初始位置: [190.0, 60, 260.0, -180.0, 0.0, -90.0]
+2026-05-12 20:54:23 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 20:54:23 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 260.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 20:54:23 - INFO - GraspSystem - 初始位置命令已发送，等待到达...
+2026-05-12 20:54:26 - INFO - GraspSystem - 当前位置: [192.6, 61.4, 251.1, 176.73, -1.77, -89.34]
+2026-05-12 20:54:26 - INFO - GraspSystem - 
+============================================================
+2026-05-12 20:54:26 - INFO - GraspSystem - VLM视觉抓取程序已启动（异步模式）
+2026-05-12 20:54:26 - INFO - GraspSystem - ============================================================
+2026-05-12 20:54:26 - INFO - GraspSystem - 目标物体: tissue
+2026-05-12 20:54:26 - INFO - GraspSystem - 基准位置: [190.0, 60, 260.0, -180.0, 0.0, -90.0]
+2026-05-12 20:54:26 - INFO - GraspSystem - VLM检测间隔: 2.0s
+2026-05-12 20:54:26 - INFO - GraspSystem - 
+2026-05-12 20:54:26 - INFO - GraspSystem - 操作说明:
+2026-05-12 20:54:26 - INFO - GraspSystem -   - 程序会在后台持续检测物体
+2026-05-12 20:54:26 - INFO - GraspSystem -   - 当检测到物体时，按 's' 键开始抓取
+2026-05-12 20:54:26 - INFO - GraspSystem -   - 抓取后会自动回到初始位置并释放物体
+2026-05-12 20:54:26 - INFO - GraspSystem -   - 按 'q' 或 ESC 键退出
+2026-05-12 20:54:26 - INFO - GraspSystem - ============================================================
+2026-05-12 20:54:28 - INFO - GraspSystem - VLM工作线程启动
+2026-05-12 20:54:28 - INFO - GraspSystem - VLM后台检测线程已启动 (间隔: 2.0s)
+2026-05-12 20:55:35 - INFO - GraspSystem - 
+程序被中断
+2026-05-12 20:55:35 - INFO - GraspSystem - 
+清理资源...
+2026-05-12 20:55:41 - INFO - GraspSystem - D435相机已停止
+2026-05-12 20:55:41 - INFO - GraspSystem - 打开夹爪...
+2026-05-12 20:55:41 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=100) - 成功
+2026-05-12 20:55:41 - INFO - GraspSystem - 回到初始位置...
+2026-05-12 20:55:41 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 20:55:41 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 260.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 20:55:43 - INFO - GraspSystem - 机械臂已断开连接

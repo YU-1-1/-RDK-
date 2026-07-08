@@ -1,0 +1,36 @@
+
+<launch>
+ <!-- 开启机器人底层相关节点  -->
+ <include file="$(find turn_on_dlrobot_robot)/launch/turn_on_dlrobot_robot_no_ekf.launch" />
+ <!-- turn on lidar开启思岚雷达  -->
+ <include file="$(find rplidar_ros)/launch/rplidar.launch" />
+ <include file="$(find laser_filters)/examples/box_filter.launch" />
+ <!-- turn on lidar开启杉川雷达  -->
+ <!-- include file="$(find ltme_node)/launch/ltme02a.launch" / -->
+ 
+ 
+ <node name="cartographer_node" pkg="cartographer_ros"
+		type="cartographer_node" args="
+			-configuration_directory $(find cartographer_ros)/configuration_files/
+			-configuration_basename location.lua
+			-load_state_filename $(find turn_on_dlrobot_robot)/map/map.bag.pbstream"
+		output="screen">
+        <remap from="imu" to="imu/data" />
+        <remap from="odom" to="raw_odom" />
+	</node>
+
+	<node name="cartographer_occupancy_grid_node" pkg="cartographer_ros" 
+		type="cartographer_occupancy_grid_node" args="
+			-resolution 0.05" 
+		output="screen">
+	</node>
+ <!-- 开启dwa_local_planner导航算法 一般用于差速车-->
+ <include file="$(find turn_on_dlrobot_robot)/launch/include/dwa_local_planner_odom.launch" />
+ <node name='send_mark' pkg="turn_on_dlrobot_robot" type="show_mark.py">
+ </node>
+
+</launch>
+
+
+
+

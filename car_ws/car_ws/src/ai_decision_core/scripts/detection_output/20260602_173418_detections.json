@@ -1,0 +1,136 @@
+[
+  {
+    "angle_deg": 17.57,
+    "bbox": [
+      44,
+      73,
+      228,
+      270
+    ],
+    "bbox_normalized": [
+      0.24774774774774774,
+      0.4339339339339339,
+      0.35735735735735735,
+      0.5635635635635635
+    ],
+    "camera_frame": {
+      "depth_m": 3.467,
+      "pixel_x": 158,
+      "pixel_y": 208
+    },
+    "confidence": 0.9,
+    "depth_distance_m": 3.4670002460479736,
+    "depth_stats": {
+      "center_depth_m": 4.676000118255615,
+      "depth_unit_detected": "meters",
+      "filtered_ratio": 0.7390671518359245,
+      "max_depth_m": 4.860000133514404,
+      "mean_depth_m": 4.13875675201416,
+      "median_depth_m": 4.115000247955322,
+      "min_depth_m": 3.4670002460479736,
+      "original_pixels": 60460,
+      "peak_depth_m": 3.748730182647705,
+      "valid_pixels": 44684
+    },
+    "distance_m": 3.617,
+    "footprint": {
+      "depth_span_m": 1.39,
+      "far_distance_m": 4.86,
+      "near_distance_m": 3.47
+    },
+    "forward_m": 3.463,
+    "label": "yellow explosion-proof high-voltage power distribution unit left",
+    "left_m": 1.046,
+    "mask_center": [
+      158,
+      208
+    ],
+    "position_3d": {
+      "x": 3.463,
+      "y": 1.046,
+      "z": 0.0
+    },
+    "relative_position": {
+      "angle": 17.566875,
+      "camera_x": -1.0464057231403212,
+      "camera_y": -0.17137674606404138,
+      "camera_z": 3.46276200698304,
+      "distance": 3.617414222124145,
+      "forward": 3.46276200698304,
+      "left": 1.0464057231403212
+    },
+    "robot_frame": {
+      "angle_deg": 17.57,
+      "distance": 3.617,
+      "x": 3.463,
+      "y": 1.046
+    }
+  },
+  {
+    "angle_deg": -4.01,
+    "bbox": [
+      268,
+      106,
+      179,
+      208
+    ],
+    "bbox_normalized": [
+      0.5590590590590591,
+      0.43793793793793795,
+      0.27927927927927926,
+      0.43343343343343343
+    ],
+    "camera_frame": {
+      "depth_m": 5.56,
+      "pixel_x": 357,
+      "pixel_y": 210
+    },
+    "confidence": 0.9,
+    "depth_distance_m": 5.560000419616699,
+    "depth_stats": {
+      "center_depth_m": 5.878000259399414,
+      "depth_unit_detected": "meters",
+      "filtered_ratio": 0.9277293695540748,
+      "max_depth_m": 8.455000877380371,
+      "mean_depth_m": 6.820775985717773,
+      "median_depth_m": 6.709000110626221,
+      "min_depth_m": 5.560000419616699,
+      "original_pixels": 33167,
+      "peak_depth_m": 6.564430236816406,
+      "valid_pixels": 30770
+    },
+    "distance_m": 5.568,
+    "footprint": {
+      "depth_span_m": 2.9,
+      "far_distance_m": 8.46,
+      "near_distance_m": 5.56
+    },
+    "forward_m": 5.554,
+    "label": "yellow explosion-proof high-voltage power distribution unit middle",
+    "left_m": -0.389,
+    "mask_center": [
+      357,
+      210
+    ],
+    "position_3d": {
+      "x": 5.554,
+      "y": -0.389,
+      "z": 0.0
+    },
+    "relative_position": {
+      "angle": -4.0121875000000005,
+      "camera_x": 0.38902581238257067,
+      "camera_y": -0.2576710090948231,
+      "camera_z": 5.554026495904564,
+      "distance": 5.567634273181909,
+      "forward": 5.554026495904564,
+      "left": -0.38902581238257067
+    },
+    "robot_frame": {
+      "angle_deg": -4.01,
+      "distance": 5.568,
+      "x": 5.554,
+      "y": -0.389
+    }
+  }
+]

@@ -1,0 +1,62 @@
+2026-05-12 20:27:05 - INFO - GraspSystem - ROS2 node initialized for image publishing
+2026-05-12 20:27:05 - INFO - GraspSystem - 初始化D435相机...
+2026-05-12 20:27:05 - INFO - GraspSystem - 指定设备序列号: 152222070872
+2026-05-12 20:27:05 - INFO - GraspSystem - 相机内参已获取:
+2026-05-12 20:27:05 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-05-12 20:27:05 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-05-12 20:27:05 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 20:27:05 - INFO - GraspSystem -   设备名称: Intel RealSense D435
+2026-05-12 20:27:05 - INFO - GraspSystem -   设备序列号: 152222070872
+2026-05-12 20:27:05 - INFO - GraspSystem -   分辨率: 640x480
+2026-05-12 20:27:05 - INFO - GraspSystem -   帧率: 30 FPS
+2026-05-12 20:27:05 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-05-12 20:27:05 - INFO - GraspSystem - D435相机初始化成功
+2026-05-12 20:27:06 - INFO - GraspSystem - Qwen VL client initialized
+2026-05-12 20:27:06 - INFO - GraspSystem - 连接机械臂...
+2026-05-12 20:27:08 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-05-12 20:27:08 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM_mycobot @ 115200
+2026-05-12 20:27:08 - INFO - GraspSystem - 机械臂连接成功
+2026-05-12 20:27:08 - INFO - GraspSystem - 夹爪控制器已初始化
+2026-05-12 20:27:08 - INFO - GraspSystem - 初始化夹爪关闭...
+2026-05-12 20:27:08 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=0) - 成功
+2026-05-12 20:27:09 - INFO - GraspSystem - 移动到初始位置: [190.0, 60, 260.0, -180.0, 0.0, -90.0]
+2026-05-12 20:27:09 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 20:27:09 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 260.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 20:27:09 - INFO - GraspSystem - 初始位置命令已发送，等待到达...
+2026-05-12 20:27:12 - INFO - GraspSystem - 当前位置: [190.3, 64.5, 253.0, 177.05, -1.01, -88.41]
+2026-05-12 20:27:12 - INFO - GraspSystem - 
+============================================================
+2026-05-12 20:27:12 - INFO - GraspSystem - VLM视觉抓取程序已启动
+2026-05-12 20:27:12 - INFO - GraspSystem - ============================================================
+2026-05-12 20:27:12 - INFO - GraspSystem - 目标物体: red date
+2026-05-12 20:27:12 - INFO - GraspSystem - 基准位置: [190.0, 60, 260.0, -180.0, 0.0, -90.0]
+2026-05-12 20:27:12 - INFO - GraspSystem - 
+2026-05-12 20:27:12 - INFO - GraspSystem - 操作说明:
+2026-05-12 20:27:12 - INFO - GraspSystem -   - 将物体放在相机视野内（距离约20-30cm）
+2026-05-12 20:27:12 - INFO - GraspSystem -   - 当检测到物体时，按 's' 键开始抓取
+2026-05-12 20:27:12 - INFO - GraspSystem -   - 抓取后会自动回到初始位置并释放物体
+2026-05-12 20:27:12 - INFO - GraspSystem -   - 按 'q' 或 ESC 键退出
+2026-05-12 20:27:12 - INFO - GraspSystem - ============================================================
+2026-05-12 20:27:21 - INFO - GraspSystem - VLM response: red date: [435, 353, 678, 728], angle: 45
+2026-05-12 20:27:21 - INFO - GraspSystem - 解析到角度: 45.0°
+2026-05-12 20:27:21 - INFO - GraspSystem - 原始坐标: [435.0, 353.0, 678.0, 728.0], 图像尺寸: 640x480
+2026-05-12 20:27:21 - INFO - GraspSystem - 检测到0-1000范围坐标，转换中...
+2026-05-12 20:27:21 - INFO - GraspSystem - 转换后像素坐标: x1=278, y1=169, x2=433, y2=349
+2026-05-12 20:27:21 - INFO - GraspSystem - 最终边界框: [278, 169, 155, 180], 角度: 45.0°
+2026-05-12 20:27:21 - INFO - GraspSystem - 绘制边界框: (278,169) -> (433,349), 中心: (355,259), 角度: 45.0°
+2026-05-12 20:27:21 - INFO - GraspSystem - 图像中心: (320.0, 240.0)
+2026-05-12 20:27:21 - INFO - GraspSystem - 像素偏移: X=35.0, Y=19.0
+2026-05-12 20:27:21 - INFO - GraspSystem - 相机坐标偏移(mm): X=10.5, Y=5.7
+2026-05-12 20:27:21 - INFO - GraspSystem - 加泵偏移后: X=-44.5, Y=20.7 (pump_x=15, pump_y=-55)
+2026-05-12 20:27:21 - INFO - GraspSystem - 加误差补偿后: X=-18.5, Y=-49.3 (error_x=-26.0, error_y=70.0)
+2026-05-12 20:27:43 - INFO - GraspSystem - 
+程序被中断
+2026-05-12 20:27:43 - INFO - GraspSystem - 
+清理资源...
+2026-05-12 20:27:43 - INFO - GraspSystem - D435相机已停止
+2026-05-12 20:27:43 - INFO - GraspSystem - 打开夹爪...
+2026-05-12 20:27:43 - INFO - GraspSystem - 夹爪动作: 设置夹爪值 (值=100) - 成功
+2026-05-12 20:27:44 - INFO - GraspSystem - 回到初始位置...
+2026-05-12 20:27:44 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-05-12 20:27:44 - INFO - GraspSystem -   目标坐标: {'x': 190.0, 'y': 60, 'z': 260.0, 'rx': -180.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-05-12 20:27:46 - INFO - GraspSystem - 机械臂已断开连接

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Decision - 机器人指挥中心 v2.0</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <h1>🤖 AI Decision Control Center <span class="version-tag">v2.0</span></h1>
+            <div class="header-right">
+                <div id="connection-status" class="status-badge status-offline">
+                    <span class="status-dot"></span>
+                    <span class="status-text">离线</span>
+                </div>
+                <div id="coverage-display" class="coverage-badge">
+                    <span class="coverage-label">覆盖率</span>
+                    <span class="coverage-value">0%</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- 左侧：实时画面 + 机械臂画面 -->
+            <aside class="left-panel">
+                <section class="panel-section video-section">
+                    <h2 class="section-title">
+                        <span class="icon">📷</span>
+                        实时画面
+                    </h2>
+                    <div class="video-container">
+                        <img id="camera-feed" src="" alt="等待画面...">
+                        <div class="video-overlay" id="video-overlay" style="display:none;">
+                            <span>等待相机连接...</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel-section arm-video-section">
+                    <h2 class="section-title">
+                        <span class="icon">🦾</span>
+                        机械臂实时画面
+                    </h2>
+                    <div class="arm-video-container">
+                        <img id="arm-video-feed" src="" alt="机械臂画面">
+                        <div id="arm-video-overlay" class="video-overlay">
+                            <span>等待机械臂连接...</span>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+
+            <!-- 中间：气体传感器 + 指令控制 + LLM决策流 -->
+            <section class="center-panel">
+                <section class="panel-section gas-section">
+                    <h2 class="section-title">
+                        <span class="icon">💨</span>
+                        气体传感器
+                    </h2>
+                    <div class="gas-grid">
+                        <div class="gas-item" data-gas="CO2">
+                            <div class="gas-name">CO₂</div>
+                            <div class="gas-value">--</div>
+                            <div class="gas-unit">ppm</div>
+                        </div>
+                        <div class="gas-item" data-gas="CH2O">
+                            <div class="gas-name">CH₂O</div>
+                            <div class="gas-value">--</div>
+                            <div class="gas-unit">mg/m³</div>
+                        </div>
+                        <div class="gas-item" data-gas="TVOC">
+                            <div class="gas-name">TVOC</div>
+                            <div class="gas-value">--</div>
+                            <div class="gas-unit">mg/m³</div>
+                        </div>
+                        <div class="gas-item" data-gas="PM25">
+                            <div class="gas-name">PM2.5</div>
+                            <div class="gas-value">--</div>
+                            <div class="gas-unit">μg/m³</div>
+                        </div>
+                        <div class="gas-item" data-gas="CH4">
+                            <div class="gas-name">CH₄</div>
+                            <div class="gas-value">--</div>
+                            <div class="gas-unit">ppm</div>
+                        </div>
+                        <div class="gas-item" data-gas="Tem">
+                            <div class="gas-name">温度</div>
+                            <div class="gas-value">--</div>
+                            <div class="gas-unit">℃</div>
+                        </div>
+                        <div class="gas-item" data-gas="Hum">
+                            <div class="gas-name">湿度</div>
+                            <div class="gas-value">--</div>
+                            <div class="gas-unit">%</div>
+                        </div>
+                        <div class="gas-item" data-gas="SF6">
+                            <div class="gas-name">SF₆</div>
+                            <div class="gas-value">--</div>
+                            <div class="gas-unit">ppm</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel-section action-section">
+                    <h2 class="section-title">
+                        <span class="icon">🎮</span>
+                        指令控制
+                    </h2>
+                    <div class="input-group">
+                        <input type="text" id="instruction-input" placeholder="输入语义指令，例如：找一下客厅里的红色水杯...">
+                        <button id="send-btn" class="btn btn-primary">发送</button>
+                    </div>
+                    <div class="quick-actions">
+                        <button id="pause-btn" class="btn btn-warning">⏸️ 暂停</button>
+                        <button id="resume-btn" class="btn btn-success">▶️ 继续</button>
+                        <button id="cancel-btn" class="btn btn-danger">🗑️ 取消</button>
+                    </div>
+                </section>
+
+                <section class="panel-section llm-section">
+                    <h2 class="section-title">
+                        <span class="icon">🧠</span>
+                        LLM 决策流
+                    </h2>
+                    <div id="llm-thoughts" class="llm-container">
+                        <div class="empty-message">等待 LLM 决策...</div>
+                    </div>
+                </section>
+            </section>
+
+            <!-- 右侧：语义地图 + 语义锚点 + 机械臂状态 + 系统日志 -->
+            <aside class="right-panel">
+                <section class="panel-section map-section">
+                    <h2 class="section-title">
+                        <span class="icon">🗺️</span>
+                        语义拓扑地图
+                    </h2>
+                    <div class="map-wrapper">
+                        <div class="map-header">
+                            <div class="map-controls">
+                                <button id="zoom-in" class="map-control-btn">+</button>
+                                <button id="zoom-out" class="map-control-btn">−</button>
+                                <button id="reset-view" class="map-control-btn">⟲</button>
+                            </div>
+                        </div>
+                        <div id="map-container" class="map-container"></div>
+                        <div class="map-legend">
+                            <div class="legend-item">
+                                <div class="legend-color robot"></div>
+                                <span>机器人位置</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color covered"></div>
+                                <span>已覆盖区域</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color frontier"></div>
+                                <span>前沿点</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color object"></div>
+                                <span>语义锚点</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel-section objects-section">
+                    <h2 class="section-title">
+                        <span class="icon">📦</span>
+                        语义锚点
+                        <span id="object-count" class="count-badge">0</span>
+                    </h2>
+                    <div id="object-list" class="object-container">
+                        <div class="empty-message">尚未发现物体</div>
+                    </div>
+                </section>
+
+                <section class="panel-section manipulation-section">
+                    <h2 class="section-title">
+                        <span class="icon">🤖</span>
+                        机械臂状态
+                    </h2>
+                    <div id="manipulation-state" class="manipulation-container">
+                        <div class="manipulation-status">
+                            <span class="manipulation-icon">🦾</span>
+                            <span id="arm-status-text" class="manipulation-text">等待机械臂连接...</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel-section log-section">
+                    <h2 class="section-title">
+                        <span class="icon">📋</span>
+                        系统日志
+                    </h2>
+                    <div id="log-container" class="log-container"></div>
+                </section>
+            </aside>
+        </main>
+    </div>
+
+    <div id="dialog-modal" class="dialog-modal">
+        <div class="dialog-box">
+            <div class="dialog-header">
+                <span class="dialog-icon">💬</span>
+                <span class="dialog-title">用户回复</span>
+            </div>
+            <div id="dialog-question" class="dialog-question"></div>
+            <input type="text" id="dialog-input" class="dialog-input" placeholder="输入您的回复...">
+            <div class="dialog-buttons">
+                <button id="dialog-send" class="dialog-btn dialog-btn-primary">✓ 发送</button>
+                <button id="dialog-cancel" class="dialog-btn dialog-btn-secondary">✗ 取消</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

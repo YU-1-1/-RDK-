@@ -1,0 +1,78 @@
+<launch>
+  <!-- Arguments参数gyro_link -->
+  <arg name="car_mode"  default="mini_tank" doc="opt: mini_tank, mini_diff, mini_4wd, top_diff, four_wheel_diff_bs, four_wheel_diff_dl"/>
+  <!--坐标变换，需要实测 -->
+  <node pkg="tf" type="static_transform_publisher" name="base_to_link" args="0 0 0 0 0 0 base_footprint base_link 100" />
+  <node pkg="tf" type="static_transform_publisher" name="base_to_imu" args="0 0 0 0 0 0 base_footprint imu_link 100" />
+
+  <!-- car_mode and tf  mini_tank-->
+  <group if="$(eval car_mode == 'mini_tank')">
+      <node pkg="tf" type="static_transform_publisher" name="base_to_laser" args="0.15 0 0.335 3.14159 0 0  base_footprint laser 100" />
+      <node pkg="tf" type="static_transform_publisher" name="base_to_camera" args="0.265 0.00 0.315 0 0 0   base_footprint camera_link 100" />
+  </group>
+
+  <!-- turn on base_serial 开启底层单片机的控制节点  -->
+  <include file="$(find turn_on_dlrobot_robot)/launch/include/base_serial.launch" />
+
+  <!--node pkg="imu_calib" type="apply_calib" name="apply_calib" output="screen" respawn="false">
+        <param name="calib_file" value="$(find turn_on_dlrobot_robot)/param_common/imu_calib.yaml" />
+        <param name="calibrate_gyros" value="true" />
+  </node-->
+
+   <arg name="imu_type" default="b9" doc="model type [a9, b9, b6 ,d6]"/>
+    <!-- imu 对应 python 文件 -->
+    <!-- node pkg="handsfree_ros_imu" type="hfi_$(arg imu_type)_ros.py" name="imu" output="screen">
+        <remap from="handsfree/imu" to="imu/data_raw" />
+        <remap from="handsfree/mag" to="imu/mag_raw" />
+    </node -->
+
+  <!-- Filter and fuse raw imu data -->
+  <node pkg="imu_filter_madgwick" type="imu_filter_node" name="imu_filter_madgwick" output="screen" respawn="false" >
+        <param name="fixed_frame" value="base_footprint" />
+        <param name="use_mag" value="false" />
+        <param name="publish_tf" value="false" />
+        <param name="use_magnetic_field_msg" value="false" />
+        <param name="world_frame" value="enu" />
+        <param name="orientation_stddev" value="0.025" />
+        <param name="angular_scale" value="1.024" />
+  </node>
+  
+  <!-- turn on ekf 扩张卡尔曼滤波 -->
+  <!--include file="$(find turn_on_dlrobot_robot)/launch/include/robot_pose_ekf.launch" /-->
+
+
+  <!-- Odom-IMU Extended Kalman Filter-->
+    <node pkg="robot_localization" type="ekf_localization_node" name="ekf_localization"> 
+        <remap from="odometry/filtered" to="odom" />
+        <rosparam command="load" file="$(find turn_on_dlrobot_robot)/param_common/robot_localization.yaml" />
+    </node>
+
+  <!-- URDF 标准化机器人描述格式 -->
+  <group if="$(eval car_mode == 'mini_4wd')">
+  <param name = "robot_description" textfile = "$(find dlrobot_robot_urdf)/urdf/mini_diff_robot.urdf"/> 
+  </group>
+  <group if="$(eval car_mode == 'mini_tank')">
+  <param name = "robot_description" textfile = "$(find dlrobot_robot_urdf)/urdf/mini_diff_robot.urdf"/> 
+  </group>
+  <group if="$(eval car_mode == 'mini_diff')">
+  <param name = "robot_description" textfile = "$(find dlrobot_robot_urdf)/urdf/mini_diff_robot.urdf"/> 
+  </group>
+  <group if="$(eval car_mode == 'top_diff')">
+  <param name = "robot_description" textfile = "$(find dlrobot_robot_urdf)/urdf/top_diff_robot.urdf"/> 
+  </group>
+  <group if="$(eval car_mode == 'four_wheel_diff_bs')">
+  <param name = "robot_description" textfile = "$(find dlrobot_robot_urdf)/urdf/four_wheel_diff_robot.urdf"/> 
+  </group>
+  <group if="$(eval car_mode == 'four_wheel_diff_dl')">
+  <param name = "robot_description" textfile = "$(find dlrobot_robot_urdf)/urdf/four_wheel_diff_robot.urdf"/> 
+  </group>
+
+  <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher" />
+  <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" />
+
+  <!--机器人控制平滑包，该官方包不支持全向机器人 -->
+  <include file="$(find turn_on_dlrobot_robot)/launch/include/velocity_smoother.launch" />
+
+ </launch>
+
+

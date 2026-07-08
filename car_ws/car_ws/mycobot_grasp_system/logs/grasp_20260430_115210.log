@@ -1,0 +1,29 @@
+2026-04-30 11:52:10 - INFO - GraspSystem - 加载手眼标定参数...
+2026-04-30 11:52:10 - INFO - GraspSystem - 手眼标定参数加载成功
+2026-04-30 11:52:10 - INFO - GraspSystem - 初始化D435相机...
+2026-04-30 11:52:10 - INFO - GraspSystem - 相机内参已获取:
+2026-04-30 11:52:10 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-04-30 11:52:10 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-04-30 11:52:10 - INFO - GraspSystem - D435相机初始化成功
+2026-04-30 11:52:10 - INFO - GraspSystem -   分辨率: 640x480
+2026-04-30 11:52:10 - INFO - GraspSystem -   帧率: 30 FPS
+2026-04-30 11:52:10 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-04-30 11:52:13 - INFO - GraspSystem - D435相机初始化成功
+2026-04-30 11:52:13 - INFO - GraspSystem - 连接机械臂...
+2026-04-30 11:52:15 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-04-30 11:52:15 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM2 @ 115200
+2026-04-30 11:52:15 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-30 11:52:15 - INFO - GraspSystem -   目标坐标: {'x': 120.0, 'y': 60, 'z': 222.2, 'rx': -120.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-04-30 11:52:15 - INFO - GraspSystem - 移动到初始位置: [120.0, 60, 222.2, -120.0, 0.0, -90.0]
+2026-04-30 11:52:18 - INFO - GraspSystem - 色块检测跟随程序已启动 - 目标颜色: black, 尺寸: 40.0mm
+2026-04-30 11:52:18 - INFO - GraspSystem - 基准位置: [120.0, 60, 222.2, -120.0, 0.0, -90.0]
+2026-04-30 11:52:18 - INFO - GraspSystem - 操作: 按's'键开始靠近, 按'q'或ESC键退出
+2026-04-30 11:52:20 - INFO - GraspSystem - 目标位置: X=364.3, Y=12.3, Z=1.0 mm, 旋转=36.9°
+2026-04-30 11:52:20 - ERROR - GraspSystem - 目标位置超出安全范围: X=364.3, Y=12.3
+2026-04-30 11:52:30 - INFO - GraspSystem - 程序被中断
+2026-04-30 11:52:30 - INFO - GraspSystem - 清理资源...
+2026-04-30 11:52:31 - INFO - GraspSystem - D435相机已停止
+2026-04-30 11:52:31 - INFO - GraspSystem - 机械臂动作: 移动到坐标 - 成功
+2026-04-30 11:52:31 - INFO - GraspSystem -   目标坐标: {'x': 120.0, 'y': 60, 'z': 222.2, 'rx': -120.0, 'ry': 0.0, 'rz': -90.0, 'speed': 30, 'mode': 1}
+2026-04-30 11:52:33 - INFO - GraspSystem - 机械臂已断开连接
+2026-04-30 11:52:33 - INFO - GraspSystem - 程序结束

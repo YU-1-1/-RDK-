@@ -1,0 +1,3 @@
+2026-04-28 14:50:49 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-04-28 14:50:49 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM1 @ 115200
+2026-04-28 14:51:16 - INFO - GraspSystem - 机械臂已断开连接

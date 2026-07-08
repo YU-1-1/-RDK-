@@ -1,0 +1,151 @@
+2026-04-28 13:01:54 - INFO - GraspSystem - 连接机械臂...
+2026-04-28 13:01:56 - WARNING - GraspSystem - 设置fresh_mode失败: 'MyCobot' object has no attribute 'set_fresh_mode'
+2026-04-28 13:01:56 - INFO - GraspSystem - 机械臂连接成功: /dev/ttyACM1 @ 115200
+2026-04-28 13:01:56 - INFO - GraspSystem - 机械臂连接成功
+2026-04-28 13:01:56 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:01:56 - INFO - GraspSystem - D435手眼标定程序
+2026-04-28 13:01:56 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:01:56 - INFO - GraspSystem - 
+2026-04-28 13:01:56 - INFO - GraspSystem - 优势:
+2026-04-28 13:01:56 - INFO - GraspSystem -   - 自动获取相机内参，无需标定
+2026-04-28 13:01:56 - INFO - GraspSystem -   - 支持多种标定方法
+2026-04-28 13:01:56 - INFO - GraspSystem -   - 提供标定质量评估
+2026-04-28 13:01:56 - INFO - GraspSystem -   - 支持Charuco板（更精准）
+2026-04-28 13:01:56 - INFO - GraspSystem - 
+2026-04-28 13:01:56 - INFO - GraspSystem - 相机内参已获取:
+2026-04-28 13:01:56 - INFO - GraspSystem -   fx=608.05, fy=608.27
+2026-04-28 13:01:56 - INFO - GraspSystem -   ppx=310.39, ppy=242.67
+2026-04-28 13:01:56 - INFO - GraspSystem - D435相机初始化成功
+2026-04-28 13:01:56 - INFO - GraspSystem -   分辨率: 640x480
+2026-04-28 13:01:56 - INFO - GraspSystem -   帧率: 30 FPS
+2026-04-28 13:01:56 - INFO - GraspSystem -   深度比例: 0.0010000000474974513
+2026-04-28 13:01:57 - INFO - GraspSystem - D435相机已初始化
+2026-04-28 13:01:57 - INFO - GraspSystem - 相机内参矩阵:
+[[608.05126953   0.         310.38943481]
+ [  0.         608.26989746 242.66664124]
+ [  0.           0.           1.        ]]
+2026-04-28 13:01:57 - INFO - GraspSystem - 畸变系数:
+[0. 0. 0. 0. 0.]
+2026-04-28 13:01:57 - INFO - GraspSystem - 相机参数已保存到: config/d435_camera_params.npz
+2026-04-28 13:01:57 - INFO - GraspSystem - 相机参数已保存到: config/d435_camera_params.npz
+2026-04-28 13:01:57 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:01:57 - INFO - GraspSystem - D435手眼标定程序 - 优化版
+2026-04-28 13:01:57 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:01:57 - INFO - GraspSystem - 
+2026-04-28 13:01:57 - INFO - GraspSystem - 标定板信息:
+2026-04-28 13:01:57 - INFO - GraspSystem -   类型: 棋盘格
+2026-04-28 13:01:57 - INFO - GraspSystem -   尺寸: 9 x 6 格
+2026-04-28 13:01:57 - INFO - GraspSystem -   每格大小: 24.0 mm
+2026-04-28 13:01:57 - INFO - GraspSystem - 
+2026-04-28 13:01:57 - INFO - GraspSystem - 需要采集样本数: 15
+2026-04-28 13:01:57 - INFO - GraspSystem - 
+2026-04-28 13:01:57 - INFO - GraspSystem - 操作说明:
+2026-04-28 13:01:57 - INFO - GraspSystem -   1. 将标定板固定在相机视野内（建议使用支架固定）
+2026-04-28 13:01:57 - INFO - GraspSystem -   2. 移动机械臂到不同位置和姿态
+2026-04-28 13:01:57 - INFO - GraspSystem -   3. 按 's' 键采集当前样本
+2026-04-28 13:01:57 - INFO - GraspSystem -   4. 按 'q' 键退出并开始标定
+2026-04-28 13:01:57 - INFO - GraspSystem - 
+2026-04-28 13:01:57 - INFO - GraspSystem - 标定建议:
+2026-04-28 13:01:57 - INFO - GraspSystem -   - 机械臂移动范围要尽可能大
+2026-04-28 13:01:57 - INFO - GraspSystem -   - 末端姿态变化要丰富（旋转不同角度）
+2026-04-28 13:01:57 - INFO - GraspSystem -   - 确保每个位置都能清晰看到标定板
+2026-04-28 13:01:57 - INFO - GraspSystem -   - 避免机械臂姿态过于相似
+2026-04-28 13:01:57 - INFO - GraspSystem -   - 建议采集15-20个样本
+2026-04-28 13:01:57 - INFO - GraspSystem -   - 标定板应充满画面的 1/3 到 2/3
+2026-04-28 13:01:57 - INFO - GraspSystem - ======================================================================
+2026-04-28 13:01:58 - INFO - GraspSystem - 
+等待相机启动...
+2026-04-28 13:02:00 - INFO - GraspSystem - 相机已就绪，开始采集样本...
+2026-04-28 13:02:31 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 1 个样本
+2026-04-28 13:02:31 - INFO - GraspSystem - 已采集 1/15 个样本
+2026-04-28 13:02:31 - INFO - GraspSystem - 机械臂位姿: 位置=[105.7, 50.8, 333.2], 姿态=[-150.43, -1.7, -65.44]
+2026-04-28 13:02:38 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 2 个样本
+2026-04-28 13:02:38 - INFO - GraspSystem - 已采集 2/15 个样本
+2026-04-28 13:02:38 - INFO - GraspSystem - 机械臂位姿: 位置=[-2.5, -77.6, 301.2], 姿态=[-175.59, 41.59, -140.66]
+2026-04-28 13:02:48 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 3 个样本
+2026-04-28 13:02:48 - INFO - GraspSystem - 已采集 3/15 个样本
+2026-04-28 13:02:48 - INFO - GraspSystem - 机械臂位姿: 位置=[256.1, -41.0, 232.5], 姿态=[-159.27, 11.76, -64.27]
+2026-04-28 13:02:54 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 4 个样本
+2026-04-28 13:02:54 - INFO - GraspSystem - 已采集 4/15 个样本
+2026-04-28 13:02:54 - INFO - GraspSystem - 机械臂位姿: 位置=[-71.1, -54.4, 301.3], 姿态=[-130.02, -2.54, -66.12]
+2026-04-28 13:03:01 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 5 个样本
+2026-04-28 13:03:01 - INFO - GraspSystem - 已采集 5/15 个样本
+2026-04-28 13:03:01 - INFO - GraspSystem - 机械臂位姿: 位置=[200.4, -41.4, 256.4], 姿态=[-155.31, 10.1, -64.12]
+2026-04-28 13:03:05 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 6 个样本
+2026-04-28 13:03:05 - INFO - GraspSystem - 已采集 6/15 个样本
+2026-04-28 13:03:05 - INFO - GraspSystem - 机械臂位姿: 位置=[17.2, -49.2, 320.1], 姿态=[-141.06, 3.08, -63.69]
+2026-04-28 13:03:11 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 7 个样本
+2026-04-28 13:03:11 - INFO - GraspSystem - 已采集 7/15 个样本
+2026-04-28 13:03:11 - INFO - GraspSystem - 机械臂位姿: 位置=[110.5, -49.2, 338.7], 姿态=[-150.79, 6.96, -72.14]
+2026-04-28 13:03:30 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 8 个样本
+2026-04-28 13:03:30 - INFO - GraspSystem - 已采集 8/15 个样本
+2026-04-28 13:03:30 - INFO - GraspSystem - 机械臂位姿: 位置=[105.7, -44.3, 356.6], 姿态=[138.38, -6.44, 115.77]
+2026-04-28 13:03:57 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 9 个样本
+2026-04-28 13:03:57 - INFO - GraspSystem - 已采集 9/15 个样本
+2026-04-28 13:03:57 - INFO - GraspSystem - 机械臂位姿: 位置=[151.2, 154.5, 215.5], 姿态=[-153.73, -2.91, -109.09]
+2026-04-28 13:04:12 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 10 个样本
+2026-04-28 13:04:12 - INFO - GraspSystem - 已采集 10/15 个样本
+2026-04-28 13:04:12 - INFO - GraspSystem - 机械臂位姿: 位置=[145.3, 168.4, 226.3], 姿态=[143.17, 12.44, 93.26]
+2026-04-28 13:04:55 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 11 个样本
+2026-04-28 13:04:55 - INFO - GraspSystem - 已采集 11/15 个样本
+2026-04-28 13:04:55 - INFO - GraspSystem - 机械臂位姿: 位置=[222.8, 23.2, 236.7], 姿态=[-160.66, 2.07, -65.61]
+2026-04-28 13:05:08 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 12 个样本
+2026-04-28 13:05:08 - INFO - GraspSystem - 已采集 12/15 个样本
+2026-04-28 13:05:08 - INFO - GraspSystem - 机械臂位姿: 位置=[213.5, 24.3, 275.3], 姿态=[141.5, -8.34, 116.57]
+2026-04-28 13:05:19 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 13 个样本
+2026-04-28 13:05:19 - INFO - GraspSystem - 已采集 13/15 个样本
+2026-04-28 13:05:19 - INFO - GraspSystem - 机械臂位姿: 位置=[104.3, -17.7, 268.1], 姿态=[132.37, -12.18, 116.23]
+2026-04-28 13:05:35 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 14 个样本
+2026-04-28 13:05:35 - INFO - GraspSystem - 已采集 14/15 个样本
+2026-04-28 13:05:35 - INFO - GraspSystem - 机械臂位姿: 位置=[-21.8, -19.2, 247.8], 姿态=[114.85, 5.41, 108.94]
+2026-04-28 13:05:51 - INFO - GraspSystem - 成功添加手眼标定样本，当前共有 15 个样本
+2026-04-28 13:05:51 - INFO - GraspSystem - 已采集 15/15 个样本
+2026-04-28 13:05:51 - INFO - GraspSystem - 机械臂位姿: 位置=[196.4, -27.4, 215.8], 姿态=[134.69, -17.87, 116.39]
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+采集完成，共 15 个样本
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+开始尝试所有标定方法...
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+============================================================
+2026-04-28 13:05:51 - INFO - GraspSystem - 使用方法: TSAI
+2026-04-28 13:05:51 - INFO - GraspSystem - ============================================================
+2026-04-28 13:05:51 - ERROR - GraspSystem - 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - ERROR - GraspSystem - TSAI 标定失败: 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+============================================================
+2026-04-28 13:05:51 - INFO - GraspSystem - 使用方法: PARK
+2026-04-28 13:05:51 - INFO - GraspSystem - ============================================================
+2026-04-28 13:05:51 - ERROR - GraspSystem - 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - ERROR - GraspSystem - PARK 标定失败: 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+============================================================
+2026-04-28 13:05:51 - INFO - GraspSystem - 使用方法: HORAUD
+2026-04-28 13:05:51 - INFO - GraspSystem - ============================================================
+2026-04-28 13:05:51 - ERROR - GraspSystem - 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - ERROR - GraspSystem - HORAUD 标定失败: 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+============================================================
+2026-04-28 13:05:51 - INFO - GraspSystem - 使用方法: ANDREFF
+2026-04-28 13:05:51 - INFO - GraspSystem - ============================================================
+2026-04-28 13:05:51 - ERROR - GraspSystem - 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - ERROR - GraspSystem - ANDREFF 标定失败: 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+============================================================
+2026-04-28 13:05:51 - INFO - GraspSystem - 使用方法: DANIILIDIS
+2026-04-28 13:05:51 - INFO - GraspSystem - ============================================================
+2026-04-28 13:05:51 - ERROR - GraspSystem - 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - ERROR - GraspSystem - DANIILIDIS 标定失败: 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+推荐最佳方法: TSAI
+2026-04-28 13:05:51 - INFO - GraspSystem - 
+使用最佳方法 TSAI 进行最终标定...
+2026-04-28 13:05:51 - ERROR - GraspSystem - 手眼标定失败: could not broadcast input array from shape (3,1) into shape (3,)
+2026-04-28 13:05:51 - ERROR - GraspSystem - 手眼标定失败!
+2026-04-28 13:05:51 - INFO - GraspSystem - D435相机已停止
+2026-04-28 13:05:51 - INFO - GraspSystem - 机械臂已断开连接
+2026-04-28 13:05:51 - ERROR - GraspSystem - 
+标定失败，请检查:
+2026-04-28 13:05:51 - ERROR - GraspSystem -   1. 标定板是否正确放置
+2026-04-28 13:05:51 - ERROR - GraspSystem -   2. 机械臂是否正常工作
+2026-04-28 13:05:51 - ERROR - GraspSystem -   3. 相机是否正常工作
+2026-04-28 13:05:51 - ERROR - GraspSystem -   4. 参考 --mode tips 获取标定建议
